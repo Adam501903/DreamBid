@@ -1,0 +1,58 @@
+{
+  "protocolVersion": 1,
+  "gameId": "opaque-backend-instance-id",
+  "matchId": 123,
+  "practiceMode": false,
+  "revision": 0,
+  "phase": "BIDDING",
+  "serverTimeMs": 1797120000000,
+  "turnDeadlineMs": 1797120050000,
+  "topic": {
+    "id": "house",
+    "name": "Dream house",
+    "base": "An average house"
+  },
+  "startingMoney": 20,
+  "maxItems": 4,
+  "lotCount": 8,
+  "currentLot": 0,
+  "lots": [
+    {
+      "itemId": "stadium",
+      "name": "Football stadium in the backyard",
+      "kind": "good",
+      "bids": []
+    }
+  ],
+  "turnPlayerId": "firebase-uid-alice",
+  "players": [
+    {
+      "id": "firebase-uid-alice",
+      "name": "Alice",
+      "money": 20,
+      "itemIds": []
+    },
+    {
+      "id": "firebase-uid-bob",
+      "name": "Bob",
+      "money": 20,
+      "itemIds": []
+    }
+  ],
+  "spectators": [
+    {
+      "id": "spectator-carol",
+      "name": "Carol",
+      "voted": false
+    }
+  ],
+  "gameOver": false,
+  "self": {
+    "role": "player",
+    "playerId": "firebase-uid-alice",
+    "canBid": true,
+    "canPass": false,
+    "minBid": 1,
+    "maxBid": 20
+  }
+}

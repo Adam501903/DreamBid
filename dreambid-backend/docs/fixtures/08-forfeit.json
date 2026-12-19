@@ -1,0 +1,109 @@
+{
+  "protocolVersion": 1,
+  "gameId": "opaque-backend-instance-id",
+  "matchId": 123,
+  "practiceMode": false,
+  "revision": 1,
+  "phase": "COMPLETE",
+  "serverTimeMs": 1797120005000,
+  "topic": {
+    "id": "house",
+    "name": "Dream house",
+    "base": "An average house"
+  },
+  "startingMoney": 20,
+  "maxItems": 4,
+  "lotCount": 8,
+  "currentLot": 0,
+  "lots": [
+    {
+      "itemId": "stadium",
+      "name": "Football stadium in the backyard",
+      "kind": "good",
+      "points": 10,
+      "bids": []
+    },
+    {
+      "itemId": "helipad",
+      "name": "Rooftop helipad",
+      "kind": "good",
+      "points": 7,
+      "bids": []
+    },
+    {
+      "itemId": "zoo",
+      "name": "Private zoo",
+      "kind": "good",
+      "points": 6,
+      "bids": []
+    },
+    {
+      "itemId": "coaster",
+      "name": "Rollercoaster",
+      "kind": "good",
+      "points": 9,
+      "bids": []
+    },
+    {
+      "itemId": "observatory",
+      "name": "Observatory",
+      "kind": "good",
+      "points": 5,
+      "bids": []
+    },
+    {
+      "itemId": "landfill",
+      "name": "Landfill next door",
+      "kind": "bad",
+      "points": -7,
+      "bids": []
+    },
+    {
+      "itemId": "ghost",
+      "name": "Haunted attic",
+      "kind": "bad",
+      "points": -6,
+      "bids": []
+    },
+    {
+      "itemId": "pool",
+      "name": "Large swimming pool",
+      "kind": "good",
+      "points": 8,
+      "bids": []
+    }
+  ],
+  "players": [
+    {
+      "id": "firebase-uid-alice",
+      "name": "Alice",
+      "money": 20,
+      "itemIds": [],
+      "score": 20
+    },
+    {
+      "id": "firebase-uid-bob",
+      "name": "Bob",
+      "money": 20,
+      "itemIds": [],
+      "score": 20
+    }
+  ],
+  "spectators": [],
+  "votes": {
+    "firebase-uid-alice": 0,
+    "firebase-uid-bob": 0
+  },
+  "gameOver": true,
+  "winnerId": "firebase-uid-bob",
+  "decidedBy": "forfeit",
+  "forfeitedBy": "firebase-uid-alice",
+  "self": {
+    "role": "player",
+    "playerId": "firebase-uid-bob",
+    "canBid": false,
+    "canPass": false,
+    "minBid": 0,
+    "maxBid": 20
+  }
+}

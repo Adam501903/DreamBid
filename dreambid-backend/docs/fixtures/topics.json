@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "house",
+    "name": "Dream house",
+    "base": "An average house",
+    "items": [
+      {
+        "id": "pool",
+        "name": "Large swimming pool",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "stadium",
+        "name": "Football stadium in the backyard",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "helipad",
+        "name": "Rooftop helipad",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "zoo",
+        "name": "Private zoo",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "coaster",
+        "name": "Rollercoaster",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "observatory",
+        "name": "Observatory",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "landfill",
+        "name": "Landfill next door",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "ghost",
+        "name": "Haunted attic",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "car",
+    "name": "Dream car",
+    "base": "An average family car",
+    "items": [
+      {
+        "id": "rocket",
+        "name": "Rocket boosters",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "wings",
+        "name": "Fold-out wings",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "autopilot",
+        "name": "Robot chauffeur",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "disco",
+        "name": "Disco lights",
+        "kind": "good",
+        "points": 4
+      },
+      {
+        "id": "fridge",
+        "name": "Mini fridge",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "gold",
+        "name": "Gold paint job",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "snail",
+        "name": "Snail-speed engine",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "skunk",
+        "name": "Permanent skunk smell",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "island",
+    "name": "Dream island",
+    "base": "A small sandy island",
+    "items": [
+      {
+        "id": "volcano",
+        "name": "Volcano hot spa",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "treasure",
+        "name": "Buried treasure",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "dolphins",
+        "name": "Friendly dolphins",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "yacht",
+        "name": "Super yacht",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "airstrip",
+        "name": "Private airstrip",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "bar",
+        "name": "Beach smoothie bar",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "sharks",
+        "name": "Shark-filled lagoon",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "tornado",
+        "name": "Tornado season",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "party",
+    "name": "Dream party",
+    "base": "A plain birthday cake",
+    "items": [
+      {
+        "id": "dj",
+        "name": "World-famous DJ",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "fireworks",
+        "name": "Fireworks show",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "celebrity",
+        "name": "Celebrity guest",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "chocolate",
+        "name": "Chocolate fountain",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "llama",
+        "name": "Llama petting zoo",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "castle",
+        "name": "Bouncy castle",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "police",
+        "name": "Police noise complaint",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "rain",
+        "name": "Thunderstorm",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "name": "Dream school",
+    "base": "An ordinary school",
+    "items": [
+      {
+        "id": "arcade",
+        "name": "Video game room",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "pizza",
+        "name": "Free pizza every day",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "slide",
+        "name": "Giant slide to class",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "pets",
+        "name": "Class puppies",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "court",
+        "name": "Basketball court",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "concert",
+        "name": "Concert hall",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "exams",
+        "name": "Daily surprise exams",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "principal",
+        "name": "Monster principal",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "trip",
+    "name": "Dream holiday",
+    "base": "A basic hotel room",
+    "items": [
+      {
+        "id": "mountain",
+        "name": "Mountain view",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "themepark",
+        "name": "Theme park pass",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "chef",
+        "name": "Private sushi chef",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "cruise",
+        "name": "Luxury cruise",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "safari",
+        "name": "Elephant safari",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "spa",
+        "name": "Hot spring spa",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "mosquito",
+        "name": "Mosquito swarm",
+        "kind": "bad",
+        "points": -6
+      },
+      {
+        "id": "lostbag",
+        "name": "Lost luggage",
+        "kind": "bad",
+        "points": -7
+      }
+    ]
+  },
+  {
+    "id": "restaurant",
+    "name": "Dream restaurant",
+    "base": "A small corner diner",
+    "items": [
+      {
+        "id": "starchef",
+        "name": "Star chef",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "lobster",
+        "name": "Lobster tank",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "violin",
+        "name": "Live violinist",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "dessert",
+        "name": "Endless dessert bar",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "rooftop",
+        "name": "Rooftop terrace",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "icecream",
+        "name": "Ice cream machine",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "cockroach",
+        "name": "Cockroach problem",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "review",
+        "name": "One-star review",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "spaceship",
+    "name": "Dream spaceship",
+    "base": "A small starter saucer",
+    "items": [
+      {
+        "id": "warp",
+        "name": "Warp drive",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "alienchef",
+        "name": "Alien chef",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "robots",
+        "name": "Robot crew",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "planet",
+        "name": "Ringed-planet tour",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "satellite",
+        "name": "Personal satellite",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "lounge",
+        "name": "Stargazing lounge",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "asteroid",
+        "name": "Asteroid hit",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "blackhole",
+        "name": "Black hole nearby",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "team",
+    "name": "Dream football team",
+    "base": "A local pitch",
+    "items": [
+      {
+        "id": "striker",
+        "name": "Legendary striker",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "keeper",
+        "name": "Wall-like goalkeeper",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "trophy",
+        "name": "Trophy cabinet",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "fans",
+        "name": "Loud ultras",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "coach",
+        "name": "Genius coach",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "bus",
+        "name": "Luxury team bus",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "redcard",
+        "name": "Red card scandal",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "injury",
+        "name": "Injury crisis",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "phone",
+    "name": "Dream phone",
+    "base": "An average smartphone",
+    "items": [
+      {
+        "id": "battery",
+        "name": "Battery that never dies",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "camera",
+        "name": "Pro camera",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "shield",
+        "name": "Unbreakable screen",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "console",
+        "name": "Console gaming mode",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "satlink",
+        "name": "Signal everywhere",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "assistant",
+        "name": "Genius AI helper",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "virus",
+        "name": "Nasty virus",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "overheat",
+        "name": "Overheats constantly",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "castle",
+    "name": "Dream castle",
+    "base": "A small stone castle",
+    "items": [
+      {
+        "id": "dragon",
+        "name": "Pet dragon",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "unicorns",
+        "name": "Unicorn stables",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "throne",
+        "name": "Golden throne room",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "knights",
+        "name": "Loyal knights",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "library",
+        "name": "Magic library",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "moat",
+        "name": "Crystal moat",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "troll",
+        "name": "Troll under the bridge",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "bats",
+        "name": "Bat-infested tower",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "garden",
+    "name": "Dream garden",
+    "base": "A plain lawn",
+    "items": [
+      {
+        "id": "fountain",
+        "name": "Grand fountain",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "treehouse",
+        "name": "Treehouse",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "sunflowers",
+        "name": "Sunflower maze",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "blossoms",
+        "name": "Cherry blossoms",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "strawberries",
+        "name": "Strawberry patch",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "butterflies",
+        "name": "Butterfly house",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "wasps",
+        "name": "Wasp nest",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "caterpillars",
+        "name": "Caterpillar plague",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "city",
+    "name": "Dream city",
+    "base": "A quiet town",
+    "items": [
+      {
+        "id": "bridge",
+        "name": "Golden bridge",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "metro",
+        "name": "Super-fast metro",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "statue",
+        "name": "Giant statue",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "theatre",
+        "name": "Theatre district",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "mall",
+        "name": "Mega mall",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "bikes",
+        "name": "Bike lanes everywhere",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "roadworks",
+        "name": "Endless roadworks",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "smog",
+        "name": "Smog cloud",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "name": "Dream pizza",
+    "base": "A plain cheese pizza",
+    "items": [
+      {
+        "id": "bacon",
+        "name": "Crispy bacon",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "cheese",
+        "name": "Triple cheese",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "chicken",
+        "name": "Grilled chicken",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "peppers",
+        "name": "Hot peppers",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "mushrooms",
+        "name": "Mushrooms",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic crust",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "anchovies",
+        "name": "Anchovy overload",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "pineapple",
+        "name": "Pineapple (controversial)",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "pet",
+    "name": "Dream pet",
+    "base": "An ordinary dog",
+    "items": [
+      {
+        "id": "talks",
+        "name": "Can talk",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "strong",
+        "name": "Lifts cars",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "rainbow",
+        "name": "Rainbow fur",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "magic",
+        "name": "Does magic tricks",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "walks",
+        "name": "Walks itself",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "fetch",
+        "name": "Fetches anything",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "accidents",
+        "name": "Never house-trained",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "shoes",
+        "name": "Chews all your shoes",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "hero",
+    "name": "Dream superhero",
+    "base": "A hero in a cape",
+    "items": [
+      {
+        "id": "flight",
+        "name": "Flight",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "lightning",
+        "name": "Lightning hands",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "armor",
+        "name": "Indestructible skin",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "mind",
+        "name": "Mind reading",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "time",
+        "name": "Time freeze",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "arm",
+        "name": "Robot arm",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "nemesis",
+        "name": "Arch-nemesis next door",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "weakness",
+        "name": "Weakness: cheese",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "bedroom",
+    "name": "Dream bedroom",
+    "base": "A simple bed",
+    "items": [
+      {
+        "id": "stars",
+        "name": "Starry ceiling",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "gaming",
+        "name": "Gaming setup",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "tv",
+        "name": "Giant TV",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "aquarium",
+        "name": "Aquarium wall",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "snacks",
+        "name": "Snack wall",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "teddy",
+        "name": "Giant teddy bear",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "neighbours",
+        "name": "Noisy neighbours",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "spider",
+        "name": "Spider in the corner",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "concert",
+    "name": "Dream concert",
+    "base": "A small stage",
+    "items": [
+      {
+        "id": "superstar",
+        "name": "Pop superstar",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "guitar",
+        "name": "Guitar legend",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "lasers",
+        "name": "Laser show",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "brass",
+        "name": "Brass section",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "drums",
+        "name": "Wild drummer",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "piano",
+        "name": "Grand piano",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "downpour",
+        "name": "Downpour",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "feedback",
+        "name": "Screeching feedback",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "pirate",
+    "name": "Dream pirate ship",
+    "base": "A little sailboat",
+    "items": [
+      {
+        "id": "chest",
+        "name": "Treasure chest",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "map",
+        "name": "Treasure map",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "kraken",
+        "name": "Friendly kraken",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "anchor",
+        "name": "Golden anchor",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "parrot",
+        "name": "Talking parrot",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "flag",
+        "name": "Pirate flag",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "wave",
+        "name": "Rogue wave",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "rats",
+        "name": "Rats in the hold",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  },
+  {
+    "id": "farm",
+    "name": "Dream farm",
+    "base": "A plain field",
+    "items": [
+      {
+        "id": "tractor",
+        "name": "Shiny tractor",
+        "kind": "good",
+        "points": 10
+      },
+      {
+        "id": "horses",
+        "name": "Horses",
+        "kind": "good",
+        "points": 9
+      },
+      {
+        "id": "cornmaze",
+        "name": "Corn maze",
+        "kind": "good",
+        "points": 8
+      },
+      {
+        "id": "orchard",
+        "name": "Apple orchard",
+        "kind": "good",
+        "points": 7
+      },
+      {
+        "id": "cows",
+        "name": "Happy cows",
+        "kind": "good",
+        "points": 6
+      },
+      {
+        "id": "sheep",
+        "name": "Fluffy sheep",
+        "kind": "good",
+        "points": 5
+      },
+      {
+        "id": "fox",
+        "name": "Fox in the henhouse",
+        "kind": "bad",
+        "points": -7
+      },
+      {
+        "id": "locusts",
+        "name": "Locust swarm",
+        "kind": "bad",
+        "points": -6
+      }
+    ]
+  }
+]

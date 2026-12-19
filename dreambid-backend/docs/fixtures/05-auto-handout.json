@@ -1,0 +1,192 @@
+{
+  "protocolVersion": 1,
+  "gameId": "opaque-backend-instance-id",
+  "matchId": 123,
+  "practiceMode": false,
+  "revision": 22,
+  "phase": "REVEAL",
+  "serverTimeMs": 1797120024000,
+  "turnDeadlineMs": 1797120026000,
+  "topic": {
+    "id": "house",
+    "name": "Dream house",
+    "base": "An average house"
+  },
+  "startingMoney": 20,
+  "maxItems": 4,
+  "lotCount": 8,
+  "currentLot": 7,
+  "lots": [
+    {
+      "itemId": "stadium",
+      "name": "Football stadium in the backyard",
+      "kind": "good",
+      "bids": [
+        {
+          "playerId": "firebase-uid-alice",
+          "amount": 3
+        },
+        {
+          "playerId": "firebase-uid-bob",
+          "amount": 5
+        },
+        {
+          "playerId": "firebase-uid-alice"
+        }
+      ],
+      "ownerId": "firebase-uid-bob",
+      "payerId": "firebase-uid-bob",
+      "price": 5
+    },
+    {
+      "itemId": "helipad",
+      "name": "Rooftop helipad",
+      "kind": "good",
+      "bids": [
+        {
+          "playerId": "firebase-uid-bob",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-alice"
+        }
+      ],
+      "ownerId": "firebase-uid-bob",
+      "payerId": "firebase-uid-bob",
+      "price": 1
+    },
+    {
+      "itemId": "zoo",
+      "name": "Private zoo",
+      "kind": "good",
+      "bids": [
+        {
+          "playerId": "firebase-uid-alice",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-bob"
+        }
+      ],
+      "ownerId": "firebase-uid-alice",
+      "payerId": "firebase-uid-alice",
+      "price": 1
+    },
+    {
+      "itemId": "coaster",
+      "name": "Rollercoaster",
+      "kind": "good",
+      "bids": [
+        {
+          "playerId": "firebase-uid-bob",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-alice"
+        }
+      ],
+      "ownerId": "firebase-uid-bob",
+      "payerId": "firebase-uid-bob",
+      "price": 1
+    },
+    {
+      "itemId": "observatory",
+      "name": "Observatory",
+      "kind": "good",
+      "bids": [
+        {
+          "playerId": "firebase-uid-alice",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-bob"
+        }
+      ],
+      "ownerId": "firebase-uid-alice",
+      "payerId": "firebase-uid-alice",
+      "price": 1
+    },
+    {
+      "itemId": "landfill",
+      "name": "Landfill next door",
+      "kind": "bad",
+      "bids": [
+        {
+          "playerId": "firebase-uid-bob",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-alice"
+        }
+      ],
+      "ownerId": "firebase-uid-alice",
+      "payerId": "firebase-uid-bob",
+      "price": 1
+    },
+    {
+      "itemId": "ghost",
+      "name": "Haunted attic",
+      "kind": "bad",
+      "bids": [
+        {
+          "playerId": "firebase-uid-alice",
+          "amount": 1
+        },
+        {
+          "playerId": "firebase-uid-bob"
+        }
+      ],
+      "ownerId": "firebase-uid-bob",
+      "payerId": "firebase-uid-alice",
+      "price": 1
+    },
+    {
+      "itemId": "pool",
+      "name": "Large swimming pool",
+      "kind": "good",
+      "bids": [],
+      "ownerId": "firebase-uid-alice",
+      "auto": true
+    }
+  ],
+  "players": [
+    {
+      "id": "firebase-uid-alice",
+      "name": "Alice",
+      "money": 17,
+      "itemIds": [
+        "zoo",
+        "observatory",
+        "landfill",
+        "pool"
+      ]
+    },
+    {
+      "id": "firebase-uid-bob",
+      "name": "Bob",
+      "money": 12,
+      "itemIds": [
+        "stadium",
+        "helipad",
+        "coaster",
+        "ghost"
+      ]
+    }
+  ],
+  "spectators": [
+    {
+      "id": "spectator-carol",
+      "name": "Carol",
+      "voted": false
+    }
+  ],
+  "gameOver": false,
+  "self": {
+    "role": "player",
+    "playerId": "firebase-uid-alice",
+    "canBid": false,
+    "canPass": false,
+    "minBid": 0,
+    "maxBid": 17
+  }
+}

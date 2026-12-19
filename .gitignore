@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-test/
+.env
+build/
+.dart_tool/
+*.iml
+.idea/
+.flutter-plugins-dependencies
