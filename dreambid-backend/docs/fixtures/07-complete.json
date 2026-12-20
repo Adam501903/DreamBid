@@ -167,7 +167,7 @@
         "landfill",
         "pool"
       ],
-      "score": 29
+      "score": 12
     },
     {
       "id": "firebase-uid-bob",
@@ -179,7 +179,7 @@
         "coaster",
         "ghost"
       ],
-      "score": 32
+      "score": 20
     }
   ],
   "spectators": [

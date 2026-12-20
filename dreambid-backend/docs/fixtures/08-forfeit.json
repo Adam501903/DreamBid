@@ -79,14 +79,14 @@
       "name": "Alice",
       "money": 20,
       "itemIds": [],
-      "score": 20
+      "score": 0
     },
     {
       "id": "firebase-uid-bob",
       "name": "Bob",
       "money": 20,
       "itemIds": [],
-      "score": 20
+      "score": 0
     }
   ],
   "spectators": [],

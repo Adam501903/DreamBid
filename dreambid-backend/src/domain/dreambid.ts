@@ -209,8 +209,9 @@ export function highBid(lot: Lot): Bid | undefined {
   return undefined;
 }
 
+/** Item points only: money left over is worth nothing. */
 export function scoreOf(state: GameState, player: Player): number {
-  return player.money + player.items.reduce((sum, itemId) => sum + itemDef(state, itemId).points, 0);
+  return player.items.reduce((sum, itemId) => sum + itemDef(state, itemId).points, 0);
 }
 
 /** The lowest legal bid for the player whose turn it is: 1 DT to open, otherwise one more than the standing bid. */

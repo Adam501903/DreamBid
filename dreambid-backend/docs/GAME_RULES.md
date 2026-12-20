@@ -14,7 +14,7 @@
 - **Item cap:** at most 4 items each. Once one player has 4, the remaining lots go to the other player for free, shown one at a time (2 s each).
 - **Deadlines:** 20 s per turn by default (`gameConfig.turnTimeoutSeconds`, 10–300); the first turn adds 30 s grace. A player who times out passes. Each resolved lot is shown for 3 s. Voting lasts 30 s.
 - **Disconnects:** never forfeit; the game continues (timeouts pass) and the player can rejoin.
-- **End and winner:** after the 8th lot, if there are spectators they each cast one vote for the better dream. Most votes wins. Equal votes (including nobody voting) → higher score wins; score = item points + money left. No spectators → score decides. Equal scores → draw. The end screen reveals the winner after a drumroll, then all points.
+- **End and winner:** after the 8th lot, if there are spectators they each cast one vote for the better dream. Most votes wins. Equal votes (including nobody voting) → higher score wins; score = item points only (money left over counts for nothing). No spectators → score decides. Equal scores → draw. The end screen reveals the winner after a drumroll, then all points.
 - **Leaving:** a player who leaves forfeits (the other wins). A spectator who leaves just loses their vote. A finished game accepts nothing.
 - **Bot:** decides only from its player view (which never contains upcoming lots) plus the catalog value of the item on offer. It never knows the auction order.
 - **Configuration:** `gameConfig: { topic?, turnTimeoutSeconds? }`; other keys → 409, bad values → 400.

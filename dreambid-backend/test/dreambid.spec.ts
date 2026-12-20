@@ -165,7 +165,7 @@ describe('visibility', () => {
     const end = projectFor(state, A, T);
     assert.equal(end.lots.length, LOT_COUNT);
     assert.equal(typeof end.lots[0].points, 'number');
-    assert.equal(end.players[0].score, STARTING_MONEY);
+    assert.equal(end.players[0].score, 0, 'money is not part of the score');
   });
 });
 
@@ -179,6 +179,19 @@ describe('voting', () => {
     }
     return state;
   }
+
+  it('money left over never decides the winner', () => {
+    const state = toVoting();
+    const [a, b] = state.players;
+    const items = topicById(state.topicId).items;
+    a.items = items.filter((item) => item.kind === 'good').slice(0, 4).map((item) => item.id);
+    b.items = items.map((item) => item.id).filter((id) => !a.items.includes(id));
+    a.money = 0;
+    b.money = STARTING_MONEY * 10;
+    expireTurn(state, state.deadlineMs!);
+    assert.equal(state.decidedBy, 'points');
+    assert.equal(state.winnerId, a.id);
+  });
 
   it('most votes wins, even against more points', () => {
     const state = toVoting();
